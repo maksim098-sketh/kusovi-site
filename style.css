@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+header {
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.btn {
+    background: black;
+    color: white;
+    padding: 12px 25px;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.block {
+    padding: 40px;
+    text-align: center;
+}
+
+.dark {
+    background: #111;
+    color: white;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 10px;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 12px;
+    width: 100%;
+    background: #667eea;
+    color: white;
+    border: none;
+}
+
+.tg-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #0088cc;
+    color: white;
+    padding: 15px;
+    border-radius: 50px;
+    text-decoration: none;
+}
